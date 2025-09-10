@@ -1,0 +1,18 @@
+# TikTok Telegram Bot Requirements - Cloud Deployment Compatible
+
+# Main Telegram bot library - stable version that works on most platforms
+python-telegram-bot[httpx]==20.3
+
+# Video downloading - using older stable version
+yt-dlp==2023.01.06
+
+# Essential dependencies only
+requests==2.31.0
+urllib3==1.26.16
+certifi==2023.5.7
+
+# Environment configuration
+python-dotenv==1.0.0
+
+# System monitoring (optional)
+psutil==5.9.1
